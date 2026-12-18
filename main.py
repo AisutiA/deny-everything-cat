@@ -13,6 +13,7 @@ DESTINATION = Path("/output/entry.png")
 
 
 def main() -> None:
+    # The paw stays on the keys; the picture goes out unchanged.
     DESTINATION.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(SOURCE, DESTINATION)
     print(f"copied {SOURCE.name} -> {DESTINATION}")
